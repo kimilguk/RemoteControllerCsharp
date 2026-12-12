@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|d:\\microsoft visual studio\\works\\remotecontrollercsharp\\desktopscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:desktopscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|d:\\microsoft visual studio\\works\\remotecontrollercsharp\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\viewerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:viewerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\setupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:setupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\viewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:viewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\serverhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:serverhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\serverconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:serverconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\hostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D036CF2-8B17-44D6-98D3-FB8BE6143893}|RemoteControl.csproj|solutionrelative:hostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,67 +27,38 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DesktopScreen.cs",
-              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\DesktopScreen.cs",
-              "RelativeDocumentMoniker": "DesktopScreen.cs",
-              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\DesktopScreen.cs",
-              "RelativeToolTip": "DesktopScreen.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAkwDMAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T04:09:47.521Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ViewerForm.cs",
-              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ViewerForm.cs",
-              "RelativeDocumentMoniker": "ViewerForm.cs",
-              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ViewerForm.cs",
-              "RelativeToolTip": "ViewerForm.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAewEQAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T03:13:34.571Z",
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-12T06:06:29.647Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ViewerForm.Designer.cs",
-              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ViewerForm.Designer.cs",
-              "RelativeDocumentMoniker": "ViewerForm.Designer.cs",
-              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ViewerForm.Designer.cs",
-              "RelativeToolTip": "ViewerForm.Designer.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Title": "SetupForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\SetupForm.cs",
+              "RelativeDocumentMoniker": "SetupForm.cs",
+              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\SetupForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "SetupForm.cs [\uB514\uC790\uC778]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T03:11:59.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-12T05:19:13.866Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ServerConnect.cs",
-              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ServerConnect.cs",
-              "RelativeDocumentMoniker": "ServerConnect.cs",
-              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ServerConnect.cs",
-              "RelativeToolTip": "ServerConnect.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "HostForm.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\HostForm.cs",
+              "RelativeDocumentMoniker": "HostForm.cs",
+              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\HostForm.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "HostForm.cs [\uB514\uC790\uC778]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T03:08:38.079Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ServerHost.cs",
-              "DocumentMoniker": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ServerHost.cs",
-              "RelativeDocumentMoniker": "ServerHost.cs",
-              "ToolTip": "D:\\Microsoft Visual Studio\\works\\RemoteControllerCsharp\\ServerHost.cs",
-              "RelativeToolTip": "ServerHost.cs",
-              "ViewState": "AgIAAK4AAAAAAAAAAAAYwNcAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T02:56:21.495Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-12T05:21:58.873Z"
             }
           ]
         }
