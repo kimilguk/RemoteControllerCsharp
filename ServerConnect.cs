@@ -76,19 +76,13 @@ namespace RemoteControl
 
         public static void Listen()
         {
-            
             listeningTask = new Task(() => RecieveTransmission());
-            transmissionTask = new Task(() => SendTransmission());
 
             listeningTask.Start();
-            transmissionTask.Start();
             listeningTask.Wait();
-            transmissionTask.Wait();
-           
 
             Disconnect(new ServerErrorHandler("Connection ending error."));
-
-        } 
+        }
 
         public static void RecieveTransmission()
         {

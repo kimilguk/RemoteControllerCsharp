@@ -81,7 +81,15 @@ namespace RemoteControl
             {
                 using (Graphics g = Graphics.FromImage(result))
                 {
-                    g.CopyFromScreen(0, 0, 0, 0, Screen.PrimaryScreen.Bounds.Size, CopyPixelOperation.SourceCopy);
+                    Rectangle screenBounds = Screen.PrimaryScreen.Bounds;
+
+                    g.CopyFromScreen(
+                        screenBounds.Left,
+                        screenBounds.Top,
+                        0,
+                        0,
+                        screenBounds.Size,
+                        CopyPixelOperation.SourceCopy);
 
                     if (CaptureMouse)
                     {
@@ -92,7 +100,11 @@ namespace RemoteControl
                         {
                             if (pci.flags == CURSOR_SHOWING)
                             {
-                                DrawIcon(g.GetHdc(), pci.ptScreenPos.x, pci.ptScreenPos.y, pci.hCursor);
+                                DrawIcon(
+    g.GetHdc(),
+    pci.ptScreenPos.x - screenBounds.Left,
+    pci.ptScreenPos.y - screenBounds.Top,
+    pci.hCursor);
                                 g.ReleaseHdc();
                             }
                         }

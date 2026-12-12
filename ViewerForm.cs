@@ -94,7 +94,10 @@ namespace RemoteControl
         {
             if (ServerConnect.isOnline)
             {
+                SendRemoteCursorPosition(e.X, e.Y);
+
                 ServerConnect.binaryWriter.Write(ServerConnect.CommandMousePressed);
+
                 if (e.Button == MouseButtons.Left)
                 {
                     ServerConnect.binaryWriter.Write(CommandLeftMouseUP);
@@ -103,7 +106,7 @@ namespace RemoteControl
                 {
                     ServerConnect.binaryWriter.Write(CommandRightMouseUP);
                 }
-                else
+                else if (e.Button == MouseButtons.Middle)
                 {
                     ServerConnect.binaryWriter.Write(CommandMiddleMouseUP);
                 }
@@ -116,7 +119,10 @@ namespace RemoteControl
         {
             if (ServerConnect.isOnline)
             {
+                SendRemoteCursorPosition(e.X, e.Y);
+
                 ServerConnect.binaryWriter.Write(ServerConnect.CommandMousePressed);
+
                 if (e.Button == MouseButtons.Left)
                 {
                     ServerConnect.binaryWriter.Write(CommandLeftMouseDOWN);
@@ -125,12 +131,45 @@ namespace RemoteControl
                 {
                     ServerConnect.binaryWriter.Write(CommandRightMouseDOWN);
                 }
-                else
+                else if (e.Button == MouseButtons.Middle)
                 {
                     ServerConnect.binaryWriter.Write(CommandMiddleMouseDOWN);
                 }
+
                 ServerConnect.binaryWriter.Flush();
             }
+        }
+
+        private void SendRemoteCursorPosition(int x, int y)
+        {
+            if (!ServerConnect.isOnline || pictureBox.Image == null)
+            {
+                return;
+            }
+
+            int imageWidth = pictureBox.Image.Width;
+            int imageHeight = pictureBox.Image.Height;
+
+            int remoteX = x * imageWidth / pictureBox.ClientSize.Width;
+            int remoteY = y * imageHeight / pictureBox.ClientSize.Height;
+
+            remoteX = Math.Max(0, Math.Min(remoteX, imageWidth - 1));
+            remoteY = Math.Max(0, Math.Min(remoteY, imageHeight - 1));
+
+            ServerConnect.binaryWriter.Write(ServerConnect.CommandCursor);
+            ServerConnect.binaryWriter.Write(remoteX);
+            ServerConnect.binaryWriter.Write(remoteY);
+            ServerConnect.binaryWriter.Flush();
+        }
+
+        private void pictureBox_MouseMove(object sender, MouseEventArgs e)
+        {
+            if (e.Button != MouseButtons.None || !ServerConnect.sendMouseInput)
+            {
+                return;
+            }
+
+            SendRemoteCursorPosition(e.X, e.Y);
         }
     }
 }
