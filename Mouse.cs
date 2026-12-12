@@ -9,7 +9,12 @@ namespace RemoteControl
     class Mouse
     {
         [DllImport("user32.dll")]
-        public static extern void mouse_event(int dwFlags, int dx, int dy, int cButtons, int dwExtraInfo);
+        public static extern void mouse_event(
+            int dwFlags,
+            int dx,
+            int dy,
+            int cButtons,
+            int dwExtraInfo);
 
         public static int MOUSEEVENTF_LEFTDOWN = 0x02;
         public static int MOUSEEVENTF_LEFTUP = 0x04;

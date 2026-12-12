@@ -14,3 +14,19 @@ C:\Programming\C#\Studies\RemoteControl\bin\Release\InputSimulator.dll
 C:\Programming\C#\Studies\RemoteControl\bin\Release\InputSimulator.pdb
 C:\Programming\C#\Studies\RemoteControl\bin\Release\InputSimulator.xml
 C:\Programming\C#\Studies\RemoteControl\obj\Release\RemoteControl.csprojResolveAssemblyReference.cache
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\RemoteControl.exe.config
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\RemoteControl.exe
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\RemoteControl.pdb
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\InputSimulator.dll
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\InputSimulator.pdb
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\bin\Release\InputSimulator.xml
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.csproj.AssemblyReference.cache
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.HostForm.resources
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.SetupForm.resources
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.Properties.Resources.resources
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.ViewerForm.resources
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.csproj.GenerateResource.cache
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.csproj.CoreCompileInputs.cache
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteCo.7BA0DFED.Up2Date
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.exe
+D:\Microsoft Visual Studio\works\RemoteControllerCsharp\obj\Release\RemoteControl.pdb

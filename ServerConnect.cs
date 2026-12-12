@@ -124,45 +124,40 @@ namespace RemoteControl
 
         public static void SendTransmission()
         {
-            if (sendMouseInput == true)
+            Point previousPoint = Cursor.Position;
+
+            while (isOnline)
             {
-                Point startingPoint = new Point(0, 0);
-                Point endingPoint = new Point(0, 0);
-                Point deltaPoint = new Point(0, 0);
-                while (isOnline)
+                if (sendMouseInput)
                 {
-                    if (sendMouseInput == true)
+                    try
                     {
+                        Point currentPoint = Cursor.Position;
+                        Point deltaPoint = new Point(
+                            currentPoint.X - previousPoint.X,
+                            currentPoint.Y - previousPoint.Y);
 
-                        try
+                        if (deltaPoint.X != 0 || deltaPoint.Y != 0)
                         {
-
-                            deltaPoint.X = endingPoint.X - startingPoint.X;                                         // how to handle delta properly. AKA how to structure
-                            deltaPoint.Y = endingPoint.Y - startingPoint.Y;
-
-                            startingPoint.X = Cursor.Position.X;
-                            startingPoint.Y = Cursor.Position.Y;
-
                             binaryWriter.Write(CommandCursor);
                             binaryWriter.Write(deltaPoint.X);
                             binaryWriter.Write(deltaPoint.Y);
                             binaryWriter.Flush();
 
-                            Thread.Sleep(30);
-                            endingPoint.X = Cursor.Position.X;
-                            endingPoint.Y = Cursor.Position.Y;
+                            previousPoint = currentPoint;
                         }
-                        catch (Exception ex)
-                        {
-                            isOnline = false;
-                        }
+
+                        Thread.Sleep(30);
                     }
-                    else
+                    catch (Exception)
                     {
-                        // Do nothing.
+                        isOnline = false;
                     }
-
-
+                }
+                else
+                {
+                    previousPoint = Cursor.Position;
+                    Thread.Sleep(30);
                 }
             }
             

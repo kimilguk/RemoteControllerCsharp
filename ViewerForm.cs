@@ -65,9 +65,14 @@ namespace RemoteControl
                 }
                 else if(e.KeyCode == Keys.Pause)
                 {
-                    if (ServerConnect.sendMouseInput == true) ServerConnect.sendMouseInput = false;
-                    else ServerConnect.sendMouseInput = true;
-                    
+                    if (ServerConnect.sendMouseInput == true)
+                    {
+                        ServerConnect.sendMouseInput = false;
+                    }
+                    else
+                    {
+                        ServerConnect.sendMouseInput = true;
+                    }
                 }
                 else
                 {

@@ -163,7 +163,16 @@ namespace RemoteControl
 
         private static void NewCursorPosition(object source, ServerEventArgs args)
         {
-            Cursor.Position = new Point(Cursor.Position.X + args.CursorPosition.X, Cursor.Position.Y + args.CursorPosition.Y);
+            int x = Cursor.Position.X + args.CursorPosition.X;
+            int y = Cursor.Position.Y + args.CursorPosition.Y;
+
+            x = Math.Max(SystemInformation.VirtualScreen.Left,
+                Math.Min(x, SystemInformation.VirtualScreen.Right - 1));
+
+            y = Math.Max(SystemInformation.VirtualScreen.Top,
+                Math.Min(y, SystemInformation.VirtualScreen.Bottom - 1));
+
+            Cursor.Position = new Point(x, y);
         }
 
         private static void UpdateCursorPosition()
